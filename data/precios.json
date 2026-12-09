@@ -6466,5 +6466,159 @@
     "bultoPromedio": 1250052.0,
     "bultoMaximo": 1372500.0,
     "bultoMinimo": 600000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros -100 Kg.",
+    "cantidad": 53,
+    "kiloPromedio": 8870.03,
+    "kiloMaximo": 9269.66,
+    "kiloMinimo": 6800.0,
+    "bultoPromedio": 803491.0,
+    "bultoMaximo": 825000.0,
+    "bultoMinimo": 680000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 100-130 Kg.",
+    "cantidad": 420,
+    "kiloPromedio": 6906.58,
+    "kiloMaximo": 7150.0,
+    "kiloMinimo": 5855.86,
+    "bultoPromedio": 846339.0,
+    "bultoMaximo": 881250.0,
+    "bultoMinimo": 650000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 130-160 Kg.",
+    "cantidad": 1708,
+    "kiloPromedio": 6227.98,
+    "kiloMaximo": 7348.99,
+    "kiloMinimo": 4482.76,
+    "bultoPromedio": 966318.0,
+    "bultoMaximo": 1108250.0,
+    "bultoMinimo": 650000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 160-180 Kg.",
+    "cantidad": 2976,
+    "kiloPromedio": 6215.23,
+    "kiloMaximo": 7050.0,
+    "kiloMinimo": 4100.0,
+    "bultoPromedio": 1096831.0,
+    "bultoMaximo": 1227600.0,
+    "bultoMinimo": 738000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 180-200 Kg.",
+    "cantidad": 6038,
+    "kiloPromedio": 5967.06,
+    "kiloMaximo": 6850.0,
+    "kiloMinimo": 5000.0,
+    "bultoPromedio": 1154108.0,
+    "bultoMaximo": 1370000.0,
+    "bultoMinimo": 925000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 200-230 Kg.",
+    "cantidad": 10355,
+    "kiloPromedio": 6024.71,
+    "kiloMaximo": 7200.0,
+    "kiloMinimo": 4150.0,
+    "bultoPromedio": 1300964.0,
+    "bultoMaximo": 1505000.0,
+    "bultoMinimo": 933750.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Terneros 230-260 Kg.",
+    "cantidad": 6003,
+    "kiloPromedio": 5503.19,
+    "kiloMaximo": 6150.0,
+    "kiloMinimo": 4555.98,
+    "bultoPromedio": 1356312.0,
+    "bultoMaximo": 1487500.0,
+    "bultoMinimo": 1180000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Novillitos 260-300 Kg.",
+    "cantidad": 8336,
+    "kiloPromedio": 5164.07,
+    "kiloMaximo": 5800.0,
+    "kiloMinimo": 3946.49,
+    "bultoPromedio": 1448452.0,
+    "bultoMaximo": 1711000.0,
+    "bultoMinimo": 1180000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Novillitos 300-330 Kg.",
+    "cantidad": 6904,
+    "kiloPromedio": 5150.78,
+    "kiloMaximo": 5970.0,
+    "kiloMinimo": 3710.69,
+    "bultoPromedio": 1636751.0,
+    "bultoMaximo": 1940250.0,
+    "bultoMinimo": 1180000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Novillitos 330-370 Kg.",
+    "cantidad": 5911,
+    "kiloPromedio": 4943.68,
+    "kiloMaximo": 5300.0,
+    "kiloMinimo": 4000.0,
+    "bultoPromedio": 1724324.0,
+    "bultoMaximo": 1924000.0,
+    "bultoMinimo": 1417500.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Novillitos 370-400 Kg.",
+    "cantidad": 1064,
+    "kiloPromedio": 4795.5,
+    "kiloMaximo": 6650.0,
+    "kiloMinimo": 3520.41,
+    "bultoPromedio": 1861621.0,
+    "bultoMaximo": 2560250.0,
+    "bultoMinimo": 1380000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Novillitos +400 Kg.",
+    "cantidad": 1508,
+    "kiloPromedio": 4194.35,
+    "kiloMaximo": 4620.0,
+    "kiloMinimo": 2978.72,
+    "bultoPromedio": 1838195.0,
+    "bultoMaximo": 2200000.0,
+    "bultoMinimo": 1400000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Ternero Holando",
+    "cantidad": 2007,
+    "kiloPromedio": 4307.93,
+    "kiloMaximo": 5060.0,
+    "kiloMinimo": 3085.94,
+    "bultoPromedio": 1038178.0,
+    "bultoMaximo": 1656200.0,
+    "bultoMinimo": 528000.0
+  },
+  {
+    "fecha": "09/12/2026",
+    "categoria": "Macho entero joven",
+    "cantidad": 108,
+    "kiloPromedio": 5129.88,
+    "kiloMaximo": 5789.47,
+    "kiloMinimo": 3157.89,
+    "bultoPromedio": 1188605.0,
+    "bultoMaximo": 1372500.0,
+    "bultoMinimo": 600000.0
   }
 ]
